@@ -1,0 +1,39 @@
+Mike Johnson
+Email: mike.j@email.com
+Phone: +1-234-567-8902
+
+OBJECTIVE
+Software Engineer with strong backend development skills
+
+EDUCATION
+Master of Computer Applications
+Tech University (2022-2024)
+
+SKILLS
+- Java (Advanced)
+- Spring Boot
+- REST API Design
+- SQL and Database Management
+- Python scripting
+- Git and GitHub
+- Data Structures
+- Problem Solving
+- Strong Communication
+- Team Leadership
+
+EXPERIENCE
+Software Developer at XYZ Corp (2024-Present)
+- Developed microservices using Spring Boot
+- Designed and implemented REST APIs
+- Database optimization using SQL
+- Code reviews and mentoring junior developers
+
+Junior Developer at StartupCo (2022-2024)
+- Built backend systems in Java
+- Worked with Python for automation
+- Collaborated in agile teams
+
+PROJECTS
+- Banking application with Spring Boot and SQL
+- Inventory management system
+- API gateway implementation

@@ -1,0 +1,29 @@
+John Doe
+Email: john.doe@email.com
+Phone: +1-234-567-8900
+
+OBJECTIVE
+Seeking a software developer position to utilize my programming skills
+
+EDUCATION
+Bachelor of Computer Science
+XYZ University (2020-2024)
+
+SKILLS
+- Java programming
+- Python
+- Data Structures and Algorithms
+- Problem Solving
+- Git version control
+- Teamwork and Communication
+
+EXPERIENCE
+Intern at ABC Tech (Summer 2023)
+- Developed web applications using Java
+- Worked on REST API development
+- Collaborated with team members
+
+PROJECTS
+- E-commerce website using Spring Boot
+- Data analysis tool in Python
+- SQL database management system

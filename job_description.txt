@@ -1,0 +1,10 @@
+Java
+Python
+SQL
+Spring Boot
+REST API
+Git
+Problem Solving
+Communication
+Teamwork
+Data Structures

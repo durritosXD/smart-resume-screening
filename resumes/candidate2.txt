@@ -1,0 +1,28 @@
+Jane Smith
+Email: jane.smith@email.com
+Phone: +1-234-567-8901
+
+OBJECTIVE
+Looking for entry-level developer role
+
+EDUCATION
+Bachelor of Information Technology
+ABC College (2021-2025)
+
+SKILLS
+- JavaScript
+- HTML/CSS
+- React
+- Node.js
+- Communication
+- Teamwork
+
+EXPERIENCE
+Freelance Web Developer (2023-Present)
+- Created responsive websites
+- Client communication and project management
+
+PROJECTS
+- Portfolio website
+- Task management application
+- Blog platform using React
