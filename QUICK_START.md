@@ -1,148 +1,131 @@
-# ⚡ Quick Start Guide
+# 🚀 Quick Start Guide
 
-## ✅ Your Project is Ready to Run!
+## One-Click Launch (Recommended)
 
-The project has been successfully compiled and tested. Java was found and everything works!
+### Windows Users
+1. **Double-click** `RUN_APP.bat`
+2. If JavaFX is not installed, it will download automatically
+3. The GUI will launch!
 
-## 🚀 How to Run (Choose One)
-
-### Option 1: PowerShell in IDE Terminal (RECOMMENDED)
+### Alternative: PowerShell
 ```powershell
-powershell -ExecutionPolicy Bypass -File run.ps1
+powershell -ExecutionPolicy Bypass -File setup_and_run_javafx.ps1
 ```
-**Why this works:** Automatically finds Java even if not in PATH
-
-### Option 2: Double-click Batch File
-- Double-click `compile_and_run_fixed.bat`
-- This searches for Java automatically
-
-### Option 3: If Java is in your PATH
-```bash
-.\compile_and_run.bat
-```
-
-## 📊 What You'll See
-
-```
-====================================
-Smart Resume Screening System
-====================================
-
-Found Java at: C:\Program Files\Java\jdk-17
-
-[1/2] Compiling Java files...
-[2/2] Compilation successful!
-
-Running Resume Screener...
-
-=== Smart Resume Screening System ===
-
-Loaded 10 required skills
-Loaded 3 resumes
-
-======================================================================
-RESUME SCREENING RESULTS
-======================================================================
-
-Rank #1
-Resume: candidate1.txt | Score: 100 | Matched Skills: [Java, Python, SQL, ...]
-----------------------------------------------------------------------
-
-Rank #2
-Resume: candidate3.txt | Score: 90 | Matched Skills: [Java, Python, SQL, ...]
-----------------------------------------------------------------------
-
-Rank #3
-Resume: candidate2.txt | Score: 30 | Matched Skills: [Java, Communication, ...]
-----------------------------------------------------------------------
-
-======================================================================
-SUMMARY
-======================================================================
-Total Resumes Screened: 3
-Required Skills: [Java, Python, SQL, Spring Boot, REST API, Git, ...]
-Highest Score: 100
-Top Candidate: candidate1.txt
-```
-
-## 🎯 Next Steps
-
-### 1. Customize Job Requirements
-Edit `job_description.txt`:
-```
-Your Skill 1
-Your Skill 2
-Your Skill 3
-```
-
-### 2. Add Your Resumes
-- Create `.txt` files in `resumes/` folder
-- Copy-paste resume content
-- Save with candidate name
-
-### 3. Run Again
-```powershell
-powershell -ExecutionPolicy Bypass -File run.ps1
-```
-
-## 🐛 Troubleshooting
-
-### "Java not found" error
-- The scripts will automatically search common Java locations
-- If still not found, install Java from: https://www.oracle.com/java/technologies/downloads/
-- Restart computer after installation
-
-### No output / Empty results
-- Make sure `job_description.txt` has skills (one per line)
-- Make sure `resumes/` folder has `.txt` files
-- Check that resume files contain text
-
-## 📁 Project Structure
-
-```
-e:\mini project oops\
-├── src\
-│   ├── Resume.java              ✅ Compiled
-│   └── ResumeScreener.java      ✅ Compiled
-├── bin\                         ✅ Created (compiled classes)
-├── resumes\
-│   ├── candidate1.txt           ✅ Sample data
-│   ├── candidate2.txt           ✅ Sample data
-│   └── candidate3.txt           ✅ Sample data
-├── job_description.txt          ✅ Sample data
-├── run.ps1                      ⭐ USE THIS
-├── compile_and_run_fixed.bat   ⭐ OR THIS
-└── compile_and_run.bat          (Original)
-```
-
-## ✨ Features
-
-- ✅ Automatic Java detection
-- ✅ No Maven required
-- ✅ No external dependencies
-- ✅ Works in IDE terminal
-- ✅ Sample data included
-- ✅ Beginner-friendly
-- ✅ Error-free
-
-## 🎓 For Your Mini Project
-
-**Key Points:**
-- Pure Java implementation
-- OOP concepts: Classes, Objects, Encapsulation
-- File I/O operations
-- String processing and matching
-- Collections (ArrayList, List)
-- Sorting algorithms
-- Clean code structure
-
-**Demo Flow:**
-1. Show `job_description.txt`
-2. Show sample resumes
-3. Run: `powershell -ExecutionPolicy Bypass -File run.ps1`
-4. Explain the ranking algorithm
-5. Show how to add new resumes
 
 ---
 
-**Everything is ready! Just run the command above.** 🎉
+## ✅ What You Need
+
+- **Java JDK 11 or higher** - [Download here](https://www.oracle.com/java/technologies/downloads/)
+- **JavaFX SDK 17** - Automatically downloaded by scripts
+
+### Verify Java Installation
+```bash
+java -version
+```
+Should show version 11 or higher.
+
+---
+
+## 📖 How to Use
+
+### Step 1: Launch the App
+- Run `RUN_APP.bat` or the PowerShell script
+- Wait for the GUI window to appear
+
+### Step 2: Add Job Requirements
+- The app loads `job_description.txt` automatically
+- Or manually enter required skills (one per line)
+
+### Step 3: Add Resumes
+- Click **"Add Resumes"** button
+- Select resume files (.txt, .pdf, .docx)
+- Multiple files can be selected at once
+
+### Step 4: Screen Candidates
+- Click **"Screen Resumes"** button
+- View results ranked by match score
+- See which skills matched for each candidate
+
+---
+
+## 🎯 Features
+
+✅ **Modern GUI** - Clean, intuitive interface  
+✅ **Multi-format Support** - .txt, .pdf, .docx files  
+✅ **Auto-setup** - Downloads JavaFX automatically  
+✅ **Real-time Results** - Instant screening and ranking  
+✅ **Easy Management** - Add/remove resumes with clicks  
+
+---
+
+## 🐛 Troubleshooting
+
+### Problem: "javac is not recognized"
+**Solution:** Install Java JDK 11+ and add to PATH
+
+### Problem: "JavaFX runtime components are missing"
+**Solution:** Run `setup_and_run_javafx.ps1` to auto-download JavaFX
+
+### Problem: GUI doesn't launch
+**Solution:** 
+1. Check Java version: `java -version` (must be 11+)
+2. Verify `javafx-sdk-17.0.2\lib` folder exists
+3. Re-run setup script
+
+### Problem: Compilation errors
+**Solution:** 
+1. Ensure all files are in `src\` folder
+2. Delete `bin` folder and try again
+3. Check Java version compatibility
+
+---
+
+## 📁 Project Files
+
+```
+mini project oops/
+├── RUN_APP.bat              ← DOUBLE-CLICK THIS!
+├── setup_and_run_javafx.ps1 ← Alternative launcher
+├── src/
+│   ├── Resume.java
+│   └── ResumeScreenerApp.java
+├── resumes/                 ← Sample resumes
+├── job_description.txt      ← Job requirements
+└── javafx-sdk-17.0.2/       ← Auto-downloaded
+```
+
+---
+
+## 💡 Tips
+
+- **Add sample resumes** in the `resumes/` folder
+- **Edit job_description.txt** to customize required skills
+- **Use .txt files** for easiest resume format
+- **PDF/DOCX support** requires additional parsing
+
+---
+
+## 🎓 For Developers
+
+### Manual Compilation
+```bash
+javac --module-path javafx-sdk-17.0.2\lib --add-modules javafx.controls,javafx.fxml -d bin src\Resume.java src\ResumeScreenerApp.java
+```
+
+### Manual Run
+```bash
+java --module-path javafx-sdk-17.0.2\lib --add-modules javafx.controls,javafx.fxml -cp bin ResumeScreenerApp
+```
+
+### Command-Line Mode (No GUI)
+```bash
+javac -d bin src\Resume.java src\ResumeScreener.java
+java -cp bin ResumeScreener
+```
+
+---
+
+## 📞 Need Help?
+
+Check the full README.md for detailed documentation.

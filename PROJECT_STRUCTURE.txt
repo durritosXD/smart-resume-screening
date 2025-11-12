@@ -1,0 +1,205 @@
+================================================================================
+                    PROJECT STRUCTURE - JavaFX Version
+================================================================================
+
+mini project oops/
+│
+├── 🚀 LAUNCH FILES (Start Here!)
+│   ├── RUN_APP.bat                      ← DOUBLE-CLICK TO START!
+│   ├── run_javafx.bat                   ← Alternative launcher
+│   ├── setup_and_run_javafx.ps1         ← Auto-setup script
+│   └── VERIFY_SETUP.bat                 ← Check installation
+│
+├── 📖 DOCUMENTATION
+│   ├── START_HERE.txt                   ← Read this first!
+│   ├── QUICK_START.md                   ← Quick setup guide
+│   ├── README.md                        ← Full documentation
+│   ├── JAVAFX_SETUP.md                  ← JavaFX setup details
+│   ├── INSTALLATION_COMPLETE.md         ← Migration summary
+│   ├── CHANGELOG.md                     ← What changed
+│   └── PROJECT_STRUCTURE.txt            ← This file
+│
+├── 💻 SOURCE CODE
+│   └── src/
+│       ├── ResumeScreenerApp.java       ← JavaFX GUI Application ⭐
+│       ├── Resume.java                  ← Core resume logic
+│       ├── ResumeScreener.java          ← CLI version (optional)
+│       └── main/
+│           └── java/
+│               └── com/resume/screening/
+│                   ├── Main.java
+│                   ├── KeywordMatcher.java
+│                   └── ResumeParser.java
+│
+├── 📁 DATA FILES
+│   ├── job_description.txt              ← Required skills (edit this!)
+│   └── resumes/                         ← Place resume files here
+│       ├── candidate1.txt
+│       ├── candidate2.txt
+│       ├── candidate3.txt
+│       ├── candidate4.txt
+│       └── candidate5.txt
+│
+├── 🔧 DEPENDENCIES
+│   ├── javafx-sdk-17.0.2/               ← JavaFX libraries ✅
+│   │   ├── lib/                         ← JAR files
+│   │   │   ├── javafx.base.jar
+│   │   │   ├── javafx.controls.jar
+│   │   │   ├── javafx.fxml.jar
+│   │   │   ├── javafx.graphics.jar
+│   │   │   └── ...
+│   │   └── legal/                       ← License files
+│   │
+│   └── pom.xml                          ← Maven dependencies
+│
+├── 🔨 BUILD FILES
+│   ├── bin/                             ← Compiled .class files
+│   ├── target/                          ← Maven build output
+│   ├── compile.bat                      ← Compile script
+│   └── compile_and_run_fixed.bat        ← Legacy compile script
+│
+├── 📦 LEGACY FILES (Optional)
+│   ├── run.bat                          ← CLI launcher
+│   ├── run.ps1                          ← CLI PowerShell launcher
+│   ├── download_and_setup.bat           ← Setup helper
+│   └── download_javafx.ps1              ← JavaFX downloader
+│
+└── 🗂️ OTHER
+    ├── .git/                            ← Git repository
+    ├── .gitignore                       ← Git ignore rules
+    └── javafx.zip                       ← JavaFX SDK archive
+
+================================================================================
+                            KEY FILES EXPLAINED
+================================================================================
+
+🚀 RUN_APP.bat
+    → One-click launcher - handles everything automatically
+    → Checks for JavaFX, compiles code, launches GUI
+    → THIS IS YOUR MAIN ENTRY POINT!
+
+💻 ResumeScreenerApp.java
+    → The JavaFX GUI application
+    → Replaces all HTML/CSS/JavaScript
+    → Modern desktop interface with buttons, forms, results
+
+📁 job_description.txt
+    → List of required skills (one per line)
+    → Edit this to customize job requirements
+    → Auto-loaded by the GUI on startup
+
+📂 resumes/
+    → Place candidate resume files here
+    → Supports .txt, .pdf, .docx formats
+    → Use "Add Resumes" button in GUI to select files
+
+🔧 javafx-sdk-17.0.2/
+    → JavaFX runtime libraries
+    → Required for GUI to work
+    → Already installed and configured
+
+================================================================================
+                        FILE FLOW DIAGRAM
+================================================================================
+
+                    USER DOUBLE-CLICKS
+                          ↓
+                    RUN_APP.bat
+                          ↓
+                    ┌─────────────┐
+                    │ Check Java  │
+                    └─────────────┘
+                          ↓
+                    ┌─────────────┐
+                    │ Check JavaFX│
+                    └─────────────┘
+                          ↓
+                    ┌─────────────┐
+                    │   Compile   │
+                    │  Java Files │
+                    └─────────────┘
+                          ↓
+                    ┌─────────────┐
+                    │   Launch    │
+                    │  JavaFX GUI │
+                    └─────────────┘
+                          ↓
+              ┌───────────────────────┐
+              │  ResumeScreenerApp    │
+              │  (GUI Window Opens)   │
+              └───────────────────────┘
+                          ↓
+              ┌───────────────────────┐
+              │ 1. Load job_description.txt
+              │ 2. User adds resumes  │
+              │ 3. User clicks "Screen"│
+              │ 4. Results displayed  │
+              └───────────────────────┘
+
+================================================================================
+                        WHAT WAS REMOVED
+================================================================================
+
+❌ web/
+   ├── index.html                        ← Replaced by JavaFX GUI
+   ├── style.css                         ← Replaced by JavaFX styling
+   └── script.js                         ← Replaced by Java event handlers
+
+❌ src/WebServer.java                    ← No longer needed
+❌ run_web.bat                           ← Web launcher removed
+❌ run_web.ps1                           ← Web launcher removed
+
+================================================================================
+                        WHAT WAS ADDED
+================================================================================
+
+✅ RUN_APP.bat                           ← New one-click launcher
+✅ VERIFY_SETUP.bat                      ← Installation checker
+✅ QUICK_START.md                        ← User guide
+✅ START_HERE.txt                        ← Simple instructions
+✅ INSTALLATION_COMPLETE.md              ← Migration summary
+✅ CHANGELOG.md                          ← Change log
+✅ PROJECT_STRUCTURE.txt                 ← This file
+
+================================================================================
+                    TECHNOLOGY STACK
+================================================================================
+
+Language:       Java 17
+GUI Framework:  JavaFX 17.0.2
+Build Tool:     Maven (optional) / Batch scripts
+Libraries:      
+  - JavaFX Controls
+  - JavaFX FXML
+  - Apache PDFBox (PDF support)
+  - Apache POI (DOCX support)
+
+================================================================================
+                    QUICK COMMANDS
+================================================================================
+
+Launch GUI:
+    RUN_APP.bat
+
+Verify Setup:
+    VERIFY_SETUP.bat
+
+Compile Only:
+    javac --module-path javafx-sdk-17.0.2\lib ^
+          --add-modules javafx.controls,javafx.fxml ^
+          -d bin src\Resume.java src\ResumeScreenerApp.java
+
+Run Only:
+    java --module-path javafx-sdk-17.0.2\lib ^
+         --add-modules javafx.controls,javafx.fxml ^
+         -cp bin ResumeScreenerApp
+
+CLI Mode (No GUI):
+    javac -d bin src\Resume.java src\ResumeScreener.java
+    java -cp bin ResumeScreener
+
+================================================================================
+
+Ready to start? Double-click RUN_APP.bat!
+
+================================================================================

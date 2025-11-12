@@ -15,6 +15,14 @@ public class Resume {
         this.score = 0;
     }
 
+    public Resume(String fileName, String content, List<String> requiredSkills) {
+        this.fileName = fileName;
+        this.content = content.toLowerCase();
+        this.matchedSkills = new ArrayList<>();
+        this.score = 0;
+        calculateScore(requiredSkills);
+    }
+
     public void calculateScore(List<String> requiredSkills) {
         for (String skill : requiredSkills) {
             String skillLower = skill.toLowerCase().trim();

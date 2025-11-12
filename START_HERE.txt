@@ -1,0 +1,92 @@
+================================================================================
+    SMART RESUME SCREENING SYSTEM - JavaFX Desktop Application
+================================================================================
+
+✅ ALL HTML/CSS FILES HAVE BEEN REPLACED WITH JAVAFX GUI!
+
+================================================================================
+    🚀 QUICK START - CHOOSE ONE METHOD:
+================================================================================
+
+METHOD 1: One-Click Launch (Recommended)
+-----------------------------------------
+Double-click: RUN_APP.bat
+
+
+METHOD 2: PowerShell Auto-Setup
+-----------------------------------------
+Right-click -> Run with PowerShell: setup_and_run_javafx.ps1
+
+
+METHOD 3: Command Line
+-----------------------------------------
+Open terminal and run:
+    powershell -ExecutionPolicy Bypass -File setup_and_run_javafx.ps1
+
+
+================================================================================
+    ✅ WHAT'S INSTALLED:
+================================================================================
+
+✓ Java JDK 17.0.17
+✓ JavaFX SDK 17.0.2
+✓ ResumeScreenerApp.java (GUI Application)
+✓ Resume.java (Core Logic)
+✓ All dependencies configured
+
+================================================================================
+    📖 HOW TO USE THE GUI:
+================================================================================
+
+1. Launch the application (use any method above)
+2. Enter job requirements in the left panel (auto-loads from job_description.txt)
+3. Click "Add Resumes" to select resume files (.txt, .pdf, .docx)
+4. Click "Screen Resumes" to see ranked results
+5. View match scores and matched skills for each candidate
+
+================================================================================
+    📁 IMPORTANT FILES:
+================================================================================
+
+RUN_APP.bat                  ← Double-click to launch!
+QUICK_START.md              ← Detailed usage guide
+README.md                   ← Full documentation
+INSTALLATION_COMPLETE.md    ← What was changed
+VERIFY_SETUP.bat           ← Check if everything is installed
+
+================================================================================
+    🔧 TROUBLESHOOTING:
+================================================================================
+
+Problem: GUI doesn't launch
+Solution: Run VERIFY_SETUP.bat to check your installation
+
+Problem: "JavaFX runtime components missing"
+Solution: The JavaFX SDK is already installed. Try running RUN_APP.bat
+
+Problem: Compilation errors
+Solution: Delete the 'bin' folder and run RUN_APP.bat again
+
+================================================================================
+    💡 TIPS:
+================================================================================
+
+• Place resume files in the 'resumes' folder for easy access
+• Edit 'job_description.txt' to set default job requirements
+• The GUI supports .txt, .pdf, and .docx file formats
+• You can select multiple resume files at once
+• Results are automatically sorted by match score
+
+================================================================================
+    📞 NEED HELP?
+================================================================================
+
+1. Read QUICK_START.md for step-by-step instructions
+2. Check README.md for detailed documentation
+3. Run VERIFY_SETUP.bat to diagnose issues
+
+================================================================================
+
+Ready to start? Double-click RUN_APP.bat now!
+
+================================================================================
